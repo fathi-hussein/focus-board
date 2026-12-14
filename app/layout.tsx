@@ -13,6 +13,9 @@ export const metadata: Metadata = {
   title: "Focus Board — Learning & Productivity Workspace",
   description:
     "Structured learning roadmaps, daily tasks, weekly planning, focus sessions, habits, and reflections.",
+  verification: {
+    google: "Zp3y7l0aQkLMgzefLqewhizbujwLllVDA41drKtND-U" ,
+  },
 };
 
 export default function RootLayout({
